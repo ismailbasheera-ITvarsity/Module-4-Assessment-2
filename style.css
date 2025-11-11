@@ -1,0 +1,124 @@
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: deepskyblue;
+}
+
+
+#grid1-1{
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+
+#img1-1-draggable{
+    position: absolute;
+    left: 630px;
+    top: 12px;
+}
+
+#grid1-2{
+    position: absolute;
+    left: 200px;
+    top: 0px;
+}
+
+#img1-2-draggable{
+    position: absolute;
+    left: 650px;
+    top: 210px;
+    cursor: move;
+}
+
+#grid1-3{
+    position: absolute;
+    left: 400px;
+    top: 0px;
+}
+
+#img1-3-draggable{
+    position: absolute;
+    left: 810px;
+    top: 400px;
+    cursor: move;
+}
+
+#grid2-1{
+    position: absolute;
+    left: 0px;
+    top: 200px;
+}
+
+#img2-1-draggable{
+    position: absolute;
+    left: 980px;
+    top: 210px;
+    cursor: move;
+}
+
+#grid2-2{
+    position: absolute;
+    left: 200px;
+    top: 200px;
+}
+
+#img2-2-draggable{
+    position: absolute;
+    left: 960px;
+    top: 380px;
+    cursor: move;
+}
+
+#grid2-3{
+    position: absolute;
+    left: 400px;
+    top: 200px;
+}
+
+#img2-3-draggable{
+    position: absolute;
+    left: 820px;
+    top: 20px;
+    cursor: move;
+}
+
+#grid3-1{
+    position: absolute;
+    left: 0px;
+    top: 400px;
+}
+
+#img3-1-draggable{
+    position: absolute;
+    left: 960px;
+    top: 4px;
+    cursor: move;
+}
+
+#grid3-2{
+    position: absolute;
+    left: 200px;
+    top: 400px;
+}
+
+#img3-2-draggable{
+    position: absolute;
+    left: 810px;
+    top: 190px;
+    cursor: move;
+}
+
+#grid3-3{
+    position: absolute;
+    left: 400px;
+    top: 400px;
+}
+
+#img3-3-draggable{
+    position: absolute;
+    left: 610px;
+    top: 380px;
+    cursor: move;
+}
